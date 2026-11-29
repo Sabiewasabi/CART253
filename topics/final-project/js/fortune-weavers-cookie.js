@@ -189,3 +189,8 @@ function mousePressed() {
         startTime = millis();
     }
 }
+
+//Draw checkered background
+function drawCheckerBoard() {
+
+}
