@@ -181,8 +181,9 @@ function mousePressed() {
 
     //Only crack the cookie when you click on it and not anywhere else on the canvas or the browser page
     if (dist(mouseX, mouseY, 300, 300) < 150) {
-        //Randomly choose a fortune every time you click again
+        //Randomly choose a fortune and passtel color every time you click again
         currentFortune = floor(random(fortunes.length));
+        currentBgColor = floor(random(pastelColors.length));
 
         hasStarted = true;
         //Tracks the time since the sketch has begun
