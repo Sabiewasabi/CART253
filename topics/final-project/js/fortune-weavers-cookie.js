@@ -192,5 +192,6 @@ function mousePressed() {
 
 //Draw checkered background
 function drawCheckerBoard() {
-
+    //Draw squares from the corner of the canvas
+    rectMode(CORNER);
 }
