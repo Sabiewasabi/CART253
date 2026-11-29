@@ -49,6 +49,12 @@ let currentLang = 0;
 //Variable for my JSON file of fortunes and languages
 let fortunes = [];
 
+//Pastel color palette variable for my background (pink, blue , mint, lavender,and peach)
+let pastelColors = ["#FFD6E8", "#C3E2FF", "#D4F5E9", "#E6D6FF", "#FFE5CC"];
+
+//Tracks current background palette color
+let currentBgColor = 0;
+
 //Async because I am loading images and sounds
 async function setup() {
     //Creating a canvas of 600x600 pixels
