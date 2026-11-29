@@ -89,8 +89,8 @@ async function setup() {
 }
 
 function draw() {
-    //Placeholder background color
-    background("#c3e2ff")
+    //Draw checkerboard background
+    drawCheckerBoard();
 
     //Before receiving a click, draw full uncracked fortune cookie at the very center of the canvas
     if (hasStarted === false) {
