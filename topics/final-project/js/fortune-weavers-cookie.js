@@ -200,4 +200,22 @@ function drawCheckerBoard() {
     let squareSize = 50;
     //Starts with pink pastel color
     let isPastel = true;
+
+    for (let y = 0; y < 600; y = y + squareSize) {
+        for (let x = 0; x < 600; x = x + squareSize) {
+            if (isPastel === true) {
+                //Starts with a pink 
+                fill(pastelColors[currentBgColor]);
+            } else {
+                //Cream color
+                fill("#FFFDF6");
+            }
+            rect(x, y, squareSize, squareSize);
+            //Flips colors
+            isPastel = !isPastel;
+        }
+        //Flips color for the next row
+        isPastel = !isPastel
+    }
+    rectMode(CENTER);
 }
