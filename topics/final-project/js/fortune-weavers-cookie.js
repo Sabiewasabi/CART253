@@ -86,6 +86,9 @@ async function setup() {
     fortunes = await loadJSON("./assets/fortunes.json")
     //Convert the loaded JSON object into a proper list so fortunes.length works
     fortunes = Object.values(fortunes)
+
+    //HAve the background start on a random color
+    currentBgColor = floor(random(pastelColors.length));
 }
 
 function draw() {
