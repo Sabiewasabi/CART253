@@ -194,4 +194,10 @@ function mousePressed() {
 function drawCheckerBoard() {
     //Draw squares from the corner of the canvas
     rectMode(CORNER);
+    noStroke();
+
+    //Sizes of the suqares in the checkerboard background
+    let squareSize = 50;
+    //Starts with pink pastel color
+    let isPastel = true;
 }
