@@ -86,9 +86,6 @@ async function setup() {
     fortunes = await loadJSON("./assets/fortunes.json")
     //Convert the loaded JSON object into a proper list so fortunes.length works
     fortunes = Object.values(fortunes)
-
-    //HAve the background start on a random color
-    currentBgColor = floor(random(pastelColors.length));
 }
 
 function draw() {
@@ -186,7 +183,14 @@ function mousePressed() {
     if (dist(mouseX, mouseY, 300, 300) < 150) {
         //Randomly choose a fortune and passtel color every time you click again
         currentFortune = floor(random(fortunes.length));
-        currentBgColor = floor(random(pastelColors.length));
+
+        //Change to the next color in the list
+        currentBgColor = currentBgColor + 1;
+
+        //Loop back to the first color of the list when we reach the end of it
+        if (currentBgColor >= pastelColors.length) {
+            currentBgColor = 0;
+        }
 
         hasStarted = true;
         //Tracks the time since the sketch has begun
