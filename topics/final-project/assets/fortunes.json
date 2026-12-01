@@ -1,82 +1,132 @@
 [
     [
         "You will soon find a sock, it will not match.",
-        "你很快会找到一只袜子，但绝对配不成对",
+        "你很快会找到一只袜子，但绝对配不成对。",
         "もうすぐ靴下が片方見つかります。ただし、ペアにはなりません。"
     ],
     [
-        "The cookie is crunchy,the future is crunchier."
+        "The cookie is crunchy, the future is crunchier.",
+        "饼干很脆，但你的未来更脆（容易碎）。",
+        "クッキーはサクサク、あなたの未来はもっとバキバキ。"
     ],
     [
-        "A meeting will be scheduled to discuss about why there are so many meetings."
+        "A meeting will be scheduled to discuss why there are so many meetings.",
+        "即将安排一场会议，专门讨论为什么会有这么多会议。",
+        "「なぜこんなに会議が多いのか」を話し合うための会議が予定されます。"
     ],
     [
-        "A great opporttunity is hiding behind your unread emails."
+        "A great opportunity is hiding behind your unread emails.",
+        "一个绝佳的机会正躲在你的未读邮件后面。",
+        "素晴らしいチャンスが、あなたの未読メールの山に隠れています。"
     ],
     [
-        "Your quick question will end in a 3-hour long thread."
+        "Your quick question will end in a 3-hour long thread.",
+        "你的“简单问一下”最终会变成长达三小时的聊天记录。",
+        "あなたの「ちょっと質問」は、3時間の長文スレッドに発展します。"
     ],
     [
-        "You haven't eaten enough cookies to obtain a fortune, please eat another one."
+        "You haven't eaten enough cookies to obtain a fortune, please eat another one.",
+        "你吃的饼干还不够多，无法解锁运势，请再吃一块。",
+        "運勢を得るにはクッキーの摂取量が足りません。もう1枚食べてください。"
     ],
     [
-        "Someone is thinking about you. Mostly wondering why you haven't replied yet."
+        "Someone is thinking about you. Mostly wondering why you haven't replied yet.",
+        "有人正在想你——主要是在想你为什么还没回消息。",
+        "誰かがあなたのことを考えています。主に「なぜまだ返信が来ないのか」と。"
     ],
     [
-        "Good news is coming your way in the next cookie."
+        "Good news is coming your way in the next cookie.",
+        "好消息正在路上，就藏在下一块饼干里。",
+        "良い知らせが近づいています。次のクッキーの中に。"
     ],
     [
-        "Don't face your fears,fear your face."
+        "Don't face your fears, fear your face.",
+        "别直面你的恐惧，先怕怕你的脸吧。",
+        "恐怖に立ち向かうな、自分の顔を恐れよ。"
     ],
     [
-        "Financial freedom is just one cancelled subscription away."
+        "Financial freedom is just one cancelled subscription away.",
+        "只要再取消一个自动续费，你就能实现财富自由了。",
+        "経済的自由まで、あとサブスクを1つ解約するだけです。"
     ],
     [
-        "Todays' forecast calls for 100% chance of doom scrolling instead of sleeping."
+        "Today's forecast calls for 100% chance of doom scrolling instead of sleeping.",
+        "今日天气预报：100%概率熬夜刷手机，而不是睡觉。",
+        "今日の予報：睡眠の確率0%、寝落ちするまでスマホを見続ける確率100%。"
     ],
     [
-        "Fortune doesn't favor fools."
+        "Fortune doesn't favor fools.",
+        "幸运之神可不会眷顾傻瓜。",
+        "幸運は愚か者には微笑みません。"
     ],
     [
-        "You belong in a museum! At least your browser history does."
+        "You belong in a museum! At least your browser history does.",
+        "你该进博物馆了！至少你的浏览器历史记录应该。",
+        "あなたは博物館行きです！少なくとも、あなたの検索履歴は。"
     ],
     [
-        "The darker the night, the brighter your phone screens becomes."
+        "The darker the night, the brighter your phone screen becomes.",
+        "夜色越深，你的手机屏幕就越亮。",
+        "夜が深まるほど、あなたのスマホの画面は明るく輝きます。"
     ],
     [
-        "You did...ok I guess."
+        "You did... ok I guess.",
+        "你做得……还行吧，大概。",
+        "まあ……よくやったんじゃないですかね、たぶん。"
     ],
     [
-        "A wise decision awaits you tomorrow. Today, however, is not looking to great."
+        "A wise decision awaits you tomorrow. Today, however, is not looking too great.",
+        "明智的决定明天在等你。至于今天嘛，看起来不太妙。",
+        "賢明な決断が明日あなたを待っています。ただし今日は、あまり期待できません。"
     ],
     [
-        "Your screen time report is arriving soon. Do not open it in public."
+        "Your screen time report is arriving soon. Do not open it in public.",
+        "你的屏幕使用时间报告即将送达，切勿在公共场合打开。",
+        "スクリーンタイムの週間レポートがまもなく届きます。人前では開かないでください。"
     ],
     [
-        "A mysterious stranger will ghost you, and it will be for the best."
+        "A mysterious stranger will ghost you, and it will be for the best.",
+        "一位神秘的陌生人将会对你已读不回，但这对你反而是件好事。",
+        "謎の人物があなたを既読スルーしますが、結果的にそれで正解です。"
     ],
     [
-        "You are destined for greatness, right after one more five-minute break."
+        "You are destined for greatness, right after one more five-minute break.",
+        "你注定成就不凡——就在你再休息五分钟之后。",
+        "あなたは偉業を成し遂げる運命です。あと5分だけ休憩した後に。"
     ],
     [
-        "Today you will solve a problem you accidentally created yesterday."
+        "Today you will solve a problem you accidentally created yesterday.",
+        "今天你将解决一个你昨天不小心亲手制造的麻烦。",
+        "今日、あなたは昨日うっかり自分で生み出した問題を解決するでしょう。"
     ],
     [
-        "An unexpected treat is in your future. Spoiler: you bought it yourself."
+        "An unexpected treat is in your future. Spoiler: you bought it yourself.",
+        "一份意想不到的奖励正在等你。剧透一下：是你自己花钱买的。",
+        "思いがけないご褒美が待っています。ネタバレ：自分で買ったものです。"
     ],
     [
-        "Trust your gut, unless it is telling you to send that risky text at 2 AM."
+        "Trust your gut, unless it is telling you to send that risky text at 2 AM.",
+        "相信你的直觉，除非它怂恿你在凌晨两点发那条危险的消息。",
+        "自分の直感を信じなさい。ただし午前2時に危険なLINEを送ろうとしている時は別です。"
     ],
     [
-        "Your bank account and your sleep schedule are currently having a competition."
+        "Your bank account and your sleep schedule are currently having a competition.",
+        "你的银行余额和你的作息时间正在比赛看谁更惨。",
+        "あなたの銀行残高と睡眠時間は、現在どちらがより深刻か競争中です。"
     ],
     [
-        "You have the power to achieve anything, except remembering why you walked into this room."
+        "You have the power to achieve anything, except remembering why you walked into this room.",
+        "你有能力做成任何事，除了想起自己为什么走进这个房间。",
+        "あなたには何でも成し遂げる力があります。この部屋に入った理由を思い出すこと以外は。"
     ],
     [
-        "A fresh start awaits you on Monday. Which Monday remains unclear."
+        "A fresh start awaits you on Monday. Which Monday remains unclear.",
+        "全新的开始将在周一等着你。至于哪一周的周一，目前还不清楚。",
+        "月曜日に新しいスタートが待っています。どの月曜日かは不明です。"
     ],
     [
-        "Beware of advice coming from a baked good."
+        "Beware of advice coming from a baked good.",
+        "千万别轻信一块烘焙食品给你的建议。",
+        "焼き菓子からのアドバイスには十分ご注意ください。"
     ]
 ]
