@@ -108,3 +108,15 @@
 > This screenshot was taken before I added the buttons and tweaked the sizing.
 
 > On a side note, I totally forgot I had to present my my work infront of the whole class and that got me feeling more stressed because I absolutely hate being the center of attention and I feel like my project will be very underwhelming compared to others..... Where do I even start I am so nervous.....
+
+- ### Final project <mark> PART 3 </mark> - **11/30/2026**
+
+> So far I am proud of how the visual feedback feels now. From restricting clicks to so the cookie only cracks when clicked directly, to letting user toggle between English, Chinese, and Japanese mid-fortune without resetting the animation. Moving forward, all that is left is to include the sound design to make the cracking and reveal moments more tactile and rewarding, as well as adding a background music to the project to make it feel attracting(?)
+
+> Another thing I am also very proud of is how my background turned out - a cute pastel checkerboard. It was a bit confusing at first but I got it to work envetually. I created a drawCheckerBoard() function that fills the canvas with 50-pixel squares. I used two for loops to draw the grid across each row and down each column, starting from the top-left corner (rectMode(CORNER)) with no borders (noStroke()). To alternate the colors without complicated math, I used a true/false toggle variable (isPastel) that switches between my pastel color and cream after every square, and flips one extra time at the end of each row so the tiles stagger into a checkerboard. At the end of the function, I switched back to rectMode(CENTER) so my fortune text and buttons stay centered.There's an image below showing exactly that process.
+
+![Line of code](./topics/final-project/assets/images/line%20of%20code.png)
+
+ > I would love for it to be able to scroll sideways,as in the checkerboard pattern moves from one side to the other continuously...One day maybe.
+
+
