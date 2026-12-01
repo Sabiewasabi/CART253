@@ -137,7 +137,17 @@ function draw() {
             //Text color
             fill("#1b191d");
             noStroke();
-            textSize(17);
+            textSize(15);
+
+            //The Chineses and Japanese characters aren't fitting into the paper image so I went to check the reference page on p5.js for text() and found that I can use textWrap() to wrap the text and make it fit
+
+            //Wrap  by words for English and by chracters for Chinese and Japnese
+            if (currentLang === 0) {
+                textWrap(WORD);
+            } else {
+                textWrap(CHAR);
+            }
+
             text(message, 300, 300, 250, 80);
 
             //Draw the left and right halves of the fortune cookie on each side
