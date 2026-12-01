@@ -24,7 +24,7 @@ SABRINA RATH
 
 ## Screenshot(s)
 
-COMING SOON
+![Final project](./topics/final-project/assets/images/final-project%20screenshot.png)
 
 ## Attribution
 
@@ -52,3 +52,7 @@ COMING SOON
 > Fixed it!!
 
 ![Fixed fortune cookie](./topics/final-project/assets/images/fixed-fortune-cookie.png)
+
+## <mark> PART 3: Final visual look </mark>  - **11/30/2026**
+
+![Final project](./topics/final-project/assets/images/final-project%20screenshot.png)
