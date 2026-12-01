@@ -171,8 +171,10 @@ function draw() {
 function mousePressed() {
     //Checks if one of the language buttons have been selected 
     for (let counter = 0; counter < 3; counter++) {
+        //From the first button, move the next ones by 90 px
         let buttonX = 210 + counter * 90;
 
+        //When button is clicked, change the language to the desired one and return to avoid cracking the cookie when clicking on the buttons
         if (dist(mouseX, mouseY, buttonX, 555) < 40) {
             currentLang = counter;
             return;
@@ -212,17 +214,17 @@ function drawCheckerBoard() {
     for (let y = 0; y < 600; y = y + squareSize) {
         for (let x = 0; x < 600; x = x + squareSize) {
             if (isPastel === true) {
-                //Starts with a pink 
+                //Starts with pink 
                 fill(pastelColors[currentBgColor]);
             } else {
-                //Cream color
+                //Cream color for the other squares
                 fill("#FFFDF6");
             }
             rect(x, y, squareSize, squareSize);
-            //Flips colors
+            //Flips color for the next suqares
             isPastel = !isPastel;
         }
-        //Flips color for the next row
+        //Flips color for the next row of squares
         isPastel = !isPastel
     }
     rectMode(CENTER);
