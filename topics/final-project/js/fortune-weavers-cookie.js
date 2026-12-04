@@ -202,7 +202,7 @@ function mousePressed() {
         //Start background music on a loop if its not playing yet
         if (bgMusic && !bgMusic.isPlaying()) {
             //Dont want the background music to be too loud
-            bgMusic.setVolume(0.3);
+            bgMusic.amp(0.3);
             //Loop the background music
             bgMusic.loop();
         }
