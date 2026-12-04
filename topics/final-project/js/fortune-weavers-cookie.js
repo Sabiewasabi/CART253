@@ -34,6 +34,9 @@ let chimePlayed = false;
 //Background music
 let bgMusic;
 
+//Has music playing or no
+let musicHasStarted = false;
+
 //Variables to track if cookie has been clicked to start animation
 
 //Cookie clicked = start animation
@@ -130,6 +133,16 @@ function draw() {
 
             //Split open the fortune cookie and reveal the paper and fortune message after 2 seconds
         } else {
+
+            //Play the chime sound once per fortune
+            if (chimePlayed === false) {
+                if (chimeSound) {
+                    chimeSound.amp(0.5);
+                    chimeSound.play();
+                }
+                chimePlayed = true;
+            }
+
             //Draw paper in the middle and keeping original paper image size
             let paperWidth = 1000;
             let paperHeight = paperWidth * (paperImg.height / paperImg.width);
@@ -200,11 +213,12 @@ function mousePressed() {
     //Only crack the cookie when you click on it and not anywhere else on the canvas or the browser page
     if (dist(mouseX, mouseY, 300, 300) < 150) {
         //Start background music on a loop if its not playing yet
-        if (bgMusic && !bgMusic.isPlaying()) {
+        if (bgMusic && musicHasStarted === false) {
             //Dont want the background music to be too loud
             bgMusic.amp(0.3);
             //Loop the background music
             bgMusic.loop();
+            musicHasStarted = true;
         }
 
         //Reset the chime so it can play again after every cookie crack
