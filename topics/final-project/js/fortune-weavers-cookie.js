@@ -199,6 +199,17 @@ function mousePressed() {
 
     //Only crack the cookie when you click on it and not anywhere else on the canvas or the browser page
     if (dist(mouseX, mouseY, 300, 300) < 150) {
+        //Start background music on a loop if its not playing yet
+        if (bgMusic && !bgMusic.isPlaying()) {
+            //Dont want the background music to be too loud
+            bgMusic.setVolume(0.3);
+            //Loop the background music
+            bgMusic.loop();
+        }
+
+        //Reset the chime so it can play again after every cookie crack
+        chimePlayed = false;
+
         //Randomly choose a fortune and passtel color every time you click again
         currentFortune = floor(random(fortunes.length));
 
