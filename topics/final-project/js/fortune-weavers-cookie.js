@@ -82,6 +82,10 @@ async function setup() {
     halfRight = await loadImage("./assets/images/half-right.png");
     paperImg = await loadImage("./assets/images/paper.png");
 
+    //Loading sound files
+    chimeSound = await loadSound("./assets/sounds/chime.mp3");
+    bgMusic = await loadSound("./assets/sound/bgmusic.mp3");
+
     //Load JSON file
     fortunes = await loadJSON("./assets/fortunes.json")
     //Convert the loaded JSON object into a proper list so fortunes.length works
