@@ -29,6 +29,8 @@ let cookieHeight;
 let crackSound;
 //Chime sound when message is revealed
 let chimeSound;
+//Checks if sound has already been played
+let chimePlayed = false;
 //Background music
 let bgMusic;
 
