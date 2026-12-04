@@ -86,7 +86,7 @@ async function setup() {
 
     //Loading sound files
     chimeSound = await loadSound("./assets/sounds/chime.mp3");
-    bgMusic = await loadSound("./assets/sound/bgmusic.mp3");
+    bgMusic = await loadSound("./assets/sounds/bgmusic.mp3");
 
     //Load JSON file
     fortunes = await loadJSON("./assets/fortunes.json")
