@@ -179,6 +179,15 @@ function draw() {
             //Draw the left and right halves of the fortune cookie on each side
             image(halfLeft, 110, 300, cookieSize, cookieHeight);
             image(halfRight, 410, 265, cookieSize, cookieHeight);
+
+            //Write "Would you like another fortune cookie?" on top op the cracked one
+            fill("#1b191d");
+            strokeWeight(3);
+            stroke("#FFFDF6")
+            textSize(25);
+            text("Would you like another fortune cookie?", 300, 80);
+            text("Click it again!", 300, 110);
+
         }
     }
 
