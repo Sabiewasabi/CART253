@@ -100,6 +100,8 @@ async function setup() {
     bgMusic.amp(0.3);
     //Loop the background music
     bgMusic.play();
+    //Loop the background music
+    bgMusic.loop();
 }
 
 function draw() {
