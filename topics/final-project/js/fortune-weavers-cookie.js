@@ -118,6 +118,11 @@ function draw() {
         stroke("#fcf4d6");
         strokeWeight(5);
         rect(300, 300, 400, 250, 25);
+
+        //Title text
+        fill("#1b191d");
+        textSize(30);
+        text("Fortune Weaver's Cookie", 300, 250);
     }
 
     //Before receiving a click, draw full uncracked fortune cookie at the very center of the canvas
