@@ -24,7 +24,7 @@ SABRINA RATH
 
 ## Screenshot(s)
 
-![Final project](./topics/final-project/assets/images/final-project%20screenshot.png)
+![Final project](./topics/final-project/assets/images/startscreen.png)
 
 ## Attribution
 
@@ -66,3 +66,10 @@ SABRINA RATH
 >I also bare in mind that my way of coding may not be as neat or straghtforward(by that I mean less lines) as others because it is also just a way of how I like to organise my thoughts. If I can have every little detail visible without i being grouped up into a more complex function for say, it also becomes easier for me to troubleshoot.
 
 ![Final project](./topics/final-project/assets/images/final-project%20screenshot.png)
+
+
+## <mark> UPDATE</mark> - **12/04/2026**
+
+> I ended up adding a start screen/page for the bgMusic to work but dont be fooled, I like blue not pink. I didnt really implement to much blue for this project but thats fine, it makes a change for once.
+
+> Pink makes it cute and cozy but blue lives in my heart forever. 
