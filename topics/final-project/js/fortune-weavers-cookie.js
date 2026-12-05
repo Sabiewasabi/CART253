@@ -116,7 +116,7 @@ function draw() {
         //Draw title card in the middle of the canvas
         push();
         fill("#fFFDF6");
-        stroke("#fcf4d6");
+        stroke("#fdc6de");
         strokeWeight(5);
         rect(300, 300, 400, 250, 25);
         pop();

@@ -22,7 +22,7 @@ SABRINA RATH
 
 ## Screenshot(s)
 
-![Final projec](./assets/images/final-project%20screenshot.png)
+![Final projec](./assets/images/startscreen.png)
 
 ## Attribution
 
