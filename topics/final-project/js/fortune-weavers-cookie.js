@@ -123,6 +123,11 @@ function draw() {
         fill("#1b191d");
         textSize(30);
         text("Fortune Weaver's Cookie", 300, 250);
+
+        //Subtitle text
+        textSize(15);
+        fill("#1b191d");
+        text("Click START to receive your lucky fortune cookie", 300, 300);
     }
 
     //Before receiving a click, draw full uncracked fortune cookie at the very center of the canvas
