@@ -111,6 +111,15 @@ function draw() {
     //Draw checkerboard background
     drawCheckerBoard();
 
+    //Show the start screen first 
+    if (screenState === "start") {
+        //Draw title card in the middle of the canvas
+        fill("#fFFDF6");
+        stroke("#fcf4d6");
+        strokeWeight(5);
+        rect(300, 300, 400, 250, 25);
+    }
+
     //Before receiving a click, draw full uncracked fortune cookie at the very center of the canvas
     if (hasStarted === false) {
         //Smoothly floats up and down
