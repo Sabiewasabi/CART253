@@ -95,6 +95,11 @@ async function setup() {
     fortunes = await loadJSON("./assets/fortunes.json")
     //Convert the loaded JSON object into a proper list so fortunes.length works
     fortunes = Object.values(fortunes)
+
+    //Dont want the background music to be too loud
+    bgMusic.amp(0.3);
+    //Loop the background music
+    bgMusic.play();
 }
 
 function draw() {
@@ -212,14 +217,9 @@ function mousePressed() {
 
     //Only crack the cookie when you click on it and not anywhere else on the canvas or the browser page
     if (dist(mouseX, mouseY, 300, 300) < 150) {
-        //Start background music on a loop if its not playing yet
-        if (bgMusic && musicHasStarted === false) {
-            //Dont want the background music to be too loud
-            bgMusic.amp(0.3);
-            //Loop the background music
-            bgMusic.loop();
-            musicHasStarted = true;
-        }
+
+        //Unlock browser audio on the very first click anywhere on the page, referenced from the p5.js page
+        userStartAudio();
 
         //Reset the chime so it can play again after every cookie crack
         chimePlayed = false;
