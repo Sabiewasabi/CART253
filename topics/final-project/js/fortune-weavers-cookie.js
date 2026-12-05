@@ -100,11 +100,13 @@ async function setup() {
     fortunes = Object.values(fortunes)
 
     //Dont want the background music to be too loud
-    bgMusic.amp(0.3);
-    //Loop the background music
-    bgMusic.play();
-    //Loop the background music
-    bgMusic.loop();
+    if (screenState === "start") {
+        bgMusic.amp(0.3);
+        //Loop the background music
+        bgMusic.play();
+        //Loop the background music
+        bgMusic.loop();
+    }
 }
 
 function draw() {
