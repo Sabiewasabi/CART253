@@ -114,10 +114,12 @@ function draw() {
     //Show the start screen first 
     if (screenState === "start") {
         //Draw title card in the middle of the canvas
+        push();
         fill("#fFFDF6");
         stroke("#fcf4d6");
         strokeWeight(5);
         rect(300, 300, 400, 250, 25);
+        pop();
 
         //Title text
         fill("#1b191d");
@@ -131,7 +133,7 @@ function draw() {
         //Subtitle text
         textSize(15);
         fill("#1b191d");
-        text("Click START to receive your lucky fortune cookie", 300, 320);
+        text("A fortune cookie awaits you...", 300, 320);
 
         //Start button
         fill("#ffd3e6");
