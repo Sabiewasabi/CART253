@@ -60,6 +60,9 @@ let pastelColors = ["#FFD6E8", "#C3E2FF", "#D4F5E9", "#E6D6FF", "#FFE5CC"];
 //Tracks current background palette color
 let currentBgColor = 0;
 
+//Tracks whether we are on the start screen or the cookie screen
+let screenState = "start";
+
 //Async because I am loading images and sounds
 async function setup() {
     //Creating a canvas of 600x600 pixels
