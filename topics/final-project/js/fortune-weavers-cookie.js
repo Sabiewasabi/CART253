@@ -124,23 +124,27 @@ function draw() {
         textSize(30);
         text("Fortune Weaver's Cookie", 300, 250);
 
+        //Dev name
+        textSize(15);
+        text("by Sabrina Rath", 300, 280);
+
         //Subtitle text
         textSize(15);
         fill("#1b191d");
-        text("Click START to receive your lucky fortune cookie", 300, 300);
+        text("Click START to receive your lucky fortune cookie", 300, 320);
 
         //Start button
         fill("#ffd3e6");
         stroke("#fdc6de");
         strokeWeight(3);
-        rect(300, 355, 150, 50, 20);
+        rect(300, 375, 150, 50, 20);
 
         //Start button label
         fill("#1b191d");
         stroke("#fFFDF6");
         strokeWeight(2);
         textSize(20);
-        text("START", 300, 355);
+        text("START", 300, 375);
 
         //Stop the draw function here until user clicks on START
         return;
@@ -272,6 +276,9 @@ function mousePressed() {
 
         //Reset the chime so it can play again after every cookie crack
         chimePlayed = false;
+
+        //MOve to the fortune cookie screen when START button is clicked
+        screenState = "game";
 
         //Randomly choose a fortune and passtel color every time you click again
         currentFortune = floor(random(fortunes.length));
