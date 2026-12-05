@@ -134,6 +134,16 @@ function draw() {
         stroke("#fdc6de");
         strokeWeight(3);
         rect(300, 355, 150, 50, 20);
+
+        //Start button label
+        fill("#1b191d");
+        stroke("#fFFDF6");
+        strokeWeight(2);
+        textSize(20);
+        text("START", 300, 355);
+
+        //Stop the draw function here until user clicks on START
+        return;
     }
 
     //Before receiving a click, draw full uncracked fortune cookie at the very center of the canvas
