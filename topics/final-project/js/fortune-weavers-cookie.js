@@ -25,8 +25,6 @@ let cookieHeight;
 
 //Sound variables
 
-//When cookie cracks, play sound
-let crackSound;
 //Chime sound when message is revealed
 let chimeSound;
 //Checks if sound has already been played
