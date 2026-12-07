@@ -122,4 +122,9 @@
 
 - ## Final project <mark> THE FINALE !! </mark> - **12/06/2026**
 
-> Here comes the end of the final project journey, woohoo!! Was it funn to make, hell yeah because it actually turn out pretty cool and funny. I would love to include a scrooling checkerboard background and a cracking sound for my project but I didn't want to go crazy over it and I didn't find a good sound file online. I also added a main screen that reads the title of the little simulator along with a short subtitle and my name. Main reason for it was actually to get the background sound to play on the very first click which you be the START button instead of the click on the fortune cookie. I don't seem to get why the song doesn't play on browser load because in other projects I've made in college it seemed to work fine, maybe because the song filr is longer? I think it's really cool what you can achieve with a data list just like how I could generate random fortunes, never knew data lists existed.
+> Here comes the end of the final project journey, woohoo!! Was it funn to make, hell yeah because it actually turn out pretty cool and funny. I would love to include a scrooling checkerboard background and a cracking sound for my project but I didn't want to go crazy over it and I didn't find a good sound file online. I also added a main screen that reads the title of the little simulator along with a short subtitle and my name. Main reason for it was actually to get the background sound to play on the very first click which you be the START button instead of the click on the fortune cookie. I don't seem to get why the song doesn't play on browser load because in other projects I've made in college it seemed to work fine, maybe because the song filr is longer? 
+
+![main screen](./topics/final-project/assets/images/startscreen.png)
+
+> I think it's really cool what you can achieve with a data list just like how I could generate random fortunes, never knew data lists existed.
+
